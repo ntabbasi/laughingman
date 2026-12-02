@@ -35,9 +35,14 @@ Array.from(box.children).forEach(
         y = y + dy;
         if (x<= 0 || x + element.offsetWidth >= box.clientWidth){
             dx = -dx;
+            element.style.backgroundColor = getColor();
+                element.style.borderColor = getColor();
+        
         }
     if (y <= 0 || y+ element.offsetHeight >= box.clientHeight){
         dy= -dy;
+        element.style.backgroundColor = getColor();
+         element.style.borderColor = getColor();
     }
         element.style.left = x + "px";
         element.style.top = y + "px";
