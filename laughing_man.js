@@ -33,6 +33,12 @@ Array.from(box.children).forEach(
 
         x = x + dx;
         y = y + dy;
+        if (x<= 0 || x + element.offsetWidth >= box.clientWidth){
+            dx = -dx;
+        }
+    if (y <= 0 || y+ element.offsetHeight >= box.clientHeight){
+        dy= -dy;
+    }
         element.style.left = x + "px";
         element.style.top = y + "px";
     }, TIMER_SPEED);
